@@ -1,0 +1,14 @@
+node_modules
+.git
+.cache
+.browser_data_dir
+.npm
+.nvm
+.pki
+.local
+.logs
+upload
+Downloads
+*.log
+.env.local
+.env.*.local
